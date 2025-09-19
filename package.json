@@ -1,0 +1,31 @@
+{
+  "name": "mcm-node-redis",
+  "version": "1.0.0",
+  "description": "Node.js Redis application with RediSearch functionality for account data management",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "redis",
+    "redisearch",
+    "nodejs",
+    "json",
+    "search"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "redis": "^4.6.12",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
